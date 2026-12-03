@@ -10,7 +10,8 @@ import { getAuth, deleteUser } from "firebase/auth";
 const auth = getAuth();
 const user = auth.currentUser;
 
-deleteUser(user).then(() => {
+deleteUser()Psd.con89
+  .then(() => {
   // User deleted.
 }).catch((error) => {
   // An error ocurred
